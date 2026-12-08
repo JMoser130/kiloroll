@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why didn't my storage change? · KiloRoll Support</title>
+<meta name="description" content="Deleted photos stay in Recently Deleted for 30 days and keep using space until it is emptied. How KiloRoll's Space Ledger counts space.">
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<style>
+  body { font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; max-width: 680px; margin: 40px auto; padding: 0 20px; color: #1d1d1f; }
+  h1 { font-size: 30px; }
+  h2 { font-size: 19px; margin-top: 28px; }
+  dt { font-weight: 600; margin-top: 14px; }
+  dd { margin: 2px 0 0 0; }
+  @media (prefers-color-scheme: dark) { body { background: #000; color: #f5f5f7; } a { color: #2997ff; } }
+</style>
+</head>
+<body>
+<p><a href="index.html">KiloRoll</a> · <a href="support.html">Support</a> · <a href="privacy.html">Privacy</a></p>
+<h1>Why didn't my storage change?</h1>
+<p>You deleted photos or videos in KiloRoll, but Settings › General › iPhone Storage still shows the same number. That's expected, and it's fixed in one step.</p>
+
+<h2>The short answer</h2>
+<p>When an app deletes a photo, iOS doesn't remove it right away. It moves it to <em>Recently Deleted</em>, where it stays for 30 days so you can change your mind. Items there keep using space until that album is emptied. Apps aren't allowed to empty it, so KiloRoll can't do it for you.</p>
+
+<h2>Empty Recently Deleted</h2>
+<ol>
+  <li>Open the Photos app and scroll down to Utilities › Recently Deleted.</li>
+  <li>Unlock it with Face ID, Touch ID or your passcode.</li>
+  <li>Tap Select, then Delete All.</li>
+  <li>Open KiloRoll. It measures your iPhone's free space again and updates the Space Ledger.</li>
+</ol>
+<p>Emptying it is permanent: after that, the photos can't be recovered. If you want one back, open Recently Deleted, select it and tap Recover instead.</p>
+
+<h2>How the Space Ledger counts</h2>
+<p>The Space Ledger on KiloRoll's main screen keeps four numbers apart, so none of them claims more than it knows.</p>
+<dl>
+  <dt>Staged in Recently Deleted</dt>
+  <dd>What KiloRoll moved there that is probably still using space. An estimate. It goes to zero once the space has come back.</dd>
+  <dt>Freed on this iPhone</dt>
+  <dd>Space measured coming back to your iPhone. KiloRoll compares your free space before and after, and counts only what it measured, never more than what was staged. This stays at 0 until Recently Deleted is emptied.</dd>
+  <dt>Removed from your library</dt>
+  <dd>An estimate of what you've removed in total. With iCloud Photos on, this includes copies stored in iCloud, so it can be bigger than what your iPhone gets back.</dd>
+  <dt>Saved by compression &amp; Live Photo stills</dt>
+  <dd>How much smaller the new copies are than the originals. The originals go to Recently Deleted, so this space also returns when you empty it.</dd>
+</dl>
+<p>The line at the top, <em>Cleaned up</em>, adds the removed and saved amounts. It's labeled "cleaned up" rather than "freed" on purpose.</p>
+
+<h2>Still no change after emptying it?</h2>
+<ul>
+  <li><strong>iCloud Photos is on.</strong> A photo you delete is removed everywhere, but your iPhone may hold only a small version of it, so the space you get back can be smaller than the size shown.</li>
+  <li><strong>The number in Settings lags.</strong> iPhone Storage can take a few minutes to update. Check again after a while.</li>
+  <li><strong>"Other" storage.</strong> System data and caches change on their own and can hide a small gain.</li>
+</ul>
+<p>Still stuck? Email <a href="mailto:support.vvdh@gmail.com">support.vvdh@gmail.com</a> with what the Space Ledger shows.</p>
+<p><a href="support.html">Back to Support</a></p>
+</body>
+</html>
